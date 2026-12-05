@@ -1,5 +1,35 @@
 [
     {
+        "Name": "Blindsee",
+        "Date": "2026-12-05",
+        "From": "Lermoos",
+        "To": "Ehrwald-Zugspitzbahn",
+        "Countries": [
+            "Austria"
+        ],
+        "Timezone": "Europe/Berlin",
+        "Lakes": [
+            "Blindsee"
+        ],
+        "Ascent (m)": 954,
+        "Descent (m)": 986,
+        "Max Elevation (m)": 1745,
+        "Min Elevation (m)": 961,
+        "Distance (km)": 20,
+        "Time (h)": 6,
+        "Difficulty": 0,
+        "Lat": 47.366881,
+        "Lng": 10.851433,
+        "Photos": [
+            "261205_01.jpg",
+            "261205_02.jpg",
+            "261205_03.jpg",
+            "261205_04.jpg",
+            "261205_05.jpg",
+            "261205_06.jpg"
+        ]
+    },
+    {
         "Name": "Vierkaser",
         "Date": "2026-11-14",
         "From": "Piding",
