@@ -1,5 +1,38 @@
 [
     {
+        "Name": "Brennkopf",
+        "Date": "2026-12-19",
+        "From": "Sachrang Ort, Aschau i. Chiemgau",
+        "To": "Oberaudorf",
+        "Countries": [
+            "Germany",
+            "Austria"
+        ],
+        "Timezone": "Europe/Berlin",
+        "Peaks": [
+            "Karspitze",
+            "Brennkopf"
+        ],
+        "Lakes": [
+            "Walchsee"
+        ],
+        "Ascent (m)": 810,
+        "Descent (m)": 1065,
+        "Max Elevation (m)": 1365,
+        "Min Elevation (m)": 468,
+        "Distance (km)": 23,
+        "Time (h)": 6,
+        "Difficulty": 0,
+        "Lat": 47.674949,
+        "Lng": 12.310217,
+        "Photos": [
+            "261219_01.jpg",
+            "261219_02.jpg",
+            "261219_03.jpg",
+            "261219_04.jpg"
+        ]
+    },
+    {
         "Name": "Blindsee",
         "Date": "2026-12-05",
         "From": "Lermoos",
