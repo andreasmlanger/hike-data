@@ -1,5 +1,43 @@
 [
     {
+        "Name": "Salmaser Höhe",
+        "Date": "2026-12-26",
+        "From": "Oberstaufen",
+        "To": "Martinszell (Allgäu)",
+        "Countries": [
+            "Germany"
+        ],
+        "Timezone": "Europe/Berlin",
+        "Peaks": [
+            "Salmaser Höhe"
+        ],
+        "Lakes": [
+            "Niedersonthofener See"
+        ],
+        "Ascent (m)": 706,
+        "Descent (m)": 760,
+        "Max Elevation (m)": 1254,
+        "Min Elevation (m)": 705,
+        "Distance (km)": 26,
+        "Time (h)": 7,
+        "Difficulty": 0,
+        "Lat": 47.570892,
+        "Lng": 10.090064,
+        "Photos": [
+            "261226_01.jpg",
+            "261226_02.jpg",
+            "261226_03.jpg",
+            "261226_04.jpg",
+            "261226_05.jpg",
+            "261226_06.jpg",
+            "261226_07.jpg",
+            "261226_08.jpg",
+            "261226_09.jpg",
+            "261226_10.jpg",
+            "261226_11.jpg"
+        ]
+    },
+    {
         "Name": "Brennkopf",
         "Date": "2026-12-19",
         "From": "Sachrang Ort, Aschau i. Chiemgau",
